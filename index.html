@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chaplora — Hospital Chaplaincy Ops</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav><div class="brand">Chaplora</div><a href="docs/PRD.md">PRD</a><a href="docs/OFFICE_HOURS.md">Diagnostic</a><a href="docs/CEO_REVIEW.md">CEO Review</a></nav>
+    <section class="hero-grid">
+      <div><p class="eyebrow">Spiritual care operations, finally visible</p><h1>End the 2am chaplain phone tree.</h1><p class="lead">Chaplora helps hospital spiritual-care directors schedule rotations, route faith-specific requests, log visits, and export accreditation-ready reports without replacing the EHR.</p><div class="cta"><a class="button" href="#dashboard">View live mockup</a><a class="button secondary" href="research/notes.md">Research notes</a></div></div>
+      <div class="card urgent"><span>Tonight’s risk</span><h2>3 open follow-ups</h2><p>ICU family requested Catholic support. On-call chaplain has not acknowledged. Escalation begins in 12 minutes.</p></div>
+    </section>
+  </header>
+  <main>
+    <section class="kpis"><div><b>90%</b><span>same-day note completion target</span></div><div><b>5+ hrs</b><span>admin time saved/week</span></div><div><b>$8K–$15K</b><span>annual department ACV</span></div><div><b>8/10</b><span>opportunity + problem score</span></div></section>
+    <section id="dashboard" class="dashboard">
+      <div class="panel wide"><div class="panel-head"><h2>Director dashboard</h2><button id="simulate">Simulate escalation</button></div><div class="timeline" id="timeline"></div></div>
+      <div class="panel"><h3>Coverage map</h3><div class="coverage"><div><span class="dot green"></span>General spiritual care <b>covered</b></div><div><span class="dot yellow"></span>Catholic request <b>pending</b></div><div><span class="dot green"></span>Spanish language <b>available</b></div><div><span class="dot red"></span>Night shift backup <b>thin</b></div></div></div>
+      <div class="panel"><h3>Visit logging</h3><form class="mock-form"><label>Unit <input value="ICU East" /></label><label>Distress level <select><option>High</option><option>Moderate</option></select></label><label>Need <input value="Family decision support" /></label><label>Follow-up <input value="Revisit before surgery consult" /></label></form></div>
+      <div class="panel visual"><h3>Faith-tradition routing</h3><div class="orbit"><span>Patient</span><i>Rabbi Cohen<br><small>available 18m</small></i><i>Sister Maria<br><small>on call</small></i><i>Imam Yusuf<br><small>backup</small></i></div></div>
+    </section>
+    <section class="workflow"><h2>Core workflow</h2><ol><li>Director publishes rotation and escalation rules.</li><li>Request enters from unit, page, or manual intake.</li><li>Chaplora routes by availability, tradition, language, and case familiarity.</li><li>Chaplain logs structured visit notes on mobile.</li><li>Reports roll up for staffing, outcomes, and accreditation.</li></ol></section>
+    <section class="pricing"><h2>Offer ladder</h2><div class="price-card"><b>Free</b><h3>Digital Transformation Guide</h3><p>Lead magnet for directors.</p></div><div class="price-card featured"><b>$500–$2K/mo</b><h3>90-day Pilot</h3><p>Scheduling, on-call, and visit-log MVP.</p></div><div class="price-card"><b>$8K–$15K/yr</b><h3>Department Plan</h3><p>Reports, admin dashboard, support.</p></div></section>
+  </main>
+  <footer>Built from sanitized public Idea of the Day research. <a href="README.md">Read the plan</a>.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
